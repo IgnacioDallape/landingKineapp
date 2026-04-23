@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinesicosport - Centro Kinesiológico | Luján de Cuyo</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header top bar -->
+    <div class="header-top">
+        <div class="container">
+            <div class="header-contact">
+                <span>📞 +54 261 4231234</span>
+                <span>✉️ info@kinesicosport.com</span>
+                <span>📍 Luján de Cuyo, Mendoza</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <div>
+                    <h1>KINESICOSPORT</h1>
+                    <small>Centro Kinesiológico</small>
+                </div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://wa.me/542614231234" class="btn-whatsapp" target="_blank">WhatsApp</a>
+                <button class="btn btn-primary" onclick="scrollTo('contacto')">Agendar turno</button>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">Centro Kinesiológico Especializado</div>
+            <h2>Recuperación integral.<br><span>Resultados reales.</span></h2>
+            <p>Tratamiento kinesiológico de alto nivel en Luján de Cuyo, Mendoza. Rehabilitación, readaptación deportiva, pilates y mucho más.</p>
+            <div class="hero-actions">
+                <button class="btn btn-hero-primary" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Agendar mi turno</button>
+                <button class="btn btn-hero-secondary" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})">Ver servicios</button>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>↓</span>
+        </div>
+    </section>
+
+    <!-- Stats bar -->
+    <div class="stats-bar">
+        <div class="container stats-content">
+            <div class="stat-item">
+                <strong>5</strong>
+                <span>Especialidades</span>
+            </div>
+            <div class="stat-item">
+                <strong>100%</strong>
+                <span>Profesionales certificados</span>
+            </div>
+            <div class="stat-item">
+                <strong>Luján de Cuyo</strong>
+                <span>Mendoza, Argentina</span>
+            </div>
+            <div class="stat-item">
+                <strong>Lun–Vie</strong>
+                <span>8:00 – 20:00</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Servicios -->
+    <section class="servicios" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Atención integral para tu salud y rendimiento deportivo</p>
+            </div>
+
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">🦴</div>
+                    <h3>Rehabilitación</h3>
+                    <p>Tratamiento kinesiológico de lesiones musculoesqueléticas y recuperación funcional completa.</p>
+                    <ul class="servicio-items">
+                        <li>Lesiones musculares</li>
+                        <li>Rehabilitación post-quirúrgica</li>
+                        <li>Electroterapia</li>
+                    </ul>
+                    <a href="#contacto" class="servicio-link">Consultar →</a>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icon">🏃</div>
+                    <h3>Readaptación</h3>
+                    <p>Retorno progresivo y seguro al deporte después de una lesión, con protocolo personalizado.</p>
+                    <ul class="servicio-items">
+                        <li>Vuelta al deporte</li>
+                        <li>Test de rendimiento</li>
+                        <li>Plan de regreso</li>
+                    </ul>
+                    <a href="#contacto" class="servicio-link">Consultar →</a>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icon">💪</div>
+                    <h3>Entrenamiento funcional</h3>
+                    <p>Acondicionamiento físico especializado con foco en la funcionalidad y prevención de lesiones.</p>
+                    <ul class="servicio-items">
+                        <li>Fuerza y movilidad</li>
+                        <li>Prevención de lesiones</li>
+                        <li>Acondicionamiento</li>
+                    </ul>
+                    <a href="#contacto" class="servicio-link">Consultar →</a>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icon">🧘</div>
+                    <h3>Pilates</h3>
+                    <p>Pilates clínico y terapéutico con enfoque en control postural y recuperación.</p>
+                    <ul class="servicio-items">
+                        <li>Pilates clínico</li>
+                        <li>Pilates terapéutico</li>
+                        <li>Control postural</li>
+                    </ul>
+                    <a href="#contacto" class="servicio-link">Consultar →</a>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icon">❄️</div>
+                    <h3>Recovery</h3>
+                    <p>Técnicas avanzadas de recuperación para deportistas: presoterapia, crioterapia y más.</p>
+                    <ul class="servicio-items">
+                        <li>Presoterapia</li>
+                        <li>Crioterapia</li>
+                        <li>Recuperación activa</li>
+                    </ul>
+                    <a href="#contacto" class="servicio-link">Consultar →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="nosotros" id="nosotros">
+        <div class="container">
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <div class="section-header left">
+                        <h2>¿Por qué elegirnos?</h2>
+                        <p>En Kinesicosport combinamos experiencia clínica con tecnología y un enfoque centrado en el paciente.</p>
+                    </div>
+                    <div class="valores-list">
+                        <div class="valor-item">
+                            <div class="valor-icon-wrap">👥</div>
+                            <div>
+                                <h4>Equipo especializado</h4>
+                                <p>Kinesiólogos certificados con experiencia en lesiones deportivas</p>
+                            </div>
+                        </div>
+                        <div class="valor-item">
+                            <div class="valor-icon-wrap">🎯</div>
+                            <div>
+                                <h4>Tratamiento personalizado</h4>
+                                <p>Plan diseñado según tu patología y objetivos</p>
+                            </div>
+                        </div>
+                        <div class="valor-item">
+                            <div class="valor-icon-wrap">📊</div>
+                            <div>
+                                <h4>Seguimiento continuo</h4>
+                                <p>Evolución monitoreada con métricas objetivas</p>
+                            </div>
+                        </div>
+                        <div class="valor-item">
+                            <div class="valor-icon-wrap">🏆</div>
+                            <div>
+                                <h4>Experiencia deportiva</h4>
+                                <p>Trabajamos con deportistas de todos los niveles</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nosotros-img">
+                    <div class="img-placeholder">
+                        <div class="img-icon">🏥</div>
+                        <p>Foto del centro</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section class="ubicacion" id="ubicacion">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestra Ubicación</h2>
+                <p>Encontranos en Luján de Cuyo, Mendoza</p>
+            </div>
+            <div class="ubicacion-content">
+                <div class="ubicacion-info">
+                    <div class="info-card">
+                        <div class="info-row">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>[Dirección completa, Luján de Cuyo]</p>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-icon">📞</span>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>+54 261 4231234</p>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-icon">✉️</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@kinesicosport.com</p>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-icon">🕐</span>
+                            <div>
+                                <strong>Horarios</strong>
+                                <p>Lun–Vie: 8:00 – 20:00<br>Sáb: 9:00 – 13:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ubicacion-map">
+                    <!-- Reemplazá el embed con la dirección real -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.7191856184503!2d-69.07227!3d-32.926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzLCsDU1JzMwLjAiUyA2OcKwMDQnMTkuMCJX!5e0!3m2!1ses!2sar!4v1640000000000"
+                        width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2>Agendá tu turno</h2>
+                <p>Completá el formulario y te contactamos a la brevedad</p>
+            </div>
+            <div class="contacto-content">
+                <form class="contacto-form" id="contactoForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono *</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+54 261 ..." required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="servicio">Servicio de interés *</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="">Seleccioná un servicio</option>
+                            <option value="rehabilitacion">Rehabilitación</option>
+                            <option value="readaptacion">Readaptación deportiva</option>
+                            <option value="entrenamiento">Entrenamiento funcional</option>
+                            <option value="pilates">Pilates</option>
+                            <option value="recovery">Recovery</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje (opcional)</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos tu caso o consulta..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Enviar consulta</button>
+                    <p class="form-note">También podés escribirnos por <a href="https://wa.me/542614231234" target="_blank">WhatsApp</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h4>⚡ KINESICOSPORT</h4>
+                    <p>Centro Kinesiológico especializado en recuperación funcional y lesiones deportivas. Luján de Cuyo, Mendoza.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="https://wa.me/542614231234" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h5>Servicios</h5>
+                    <ul>
+                        <li><a href="#servicios">Rehabilitación</a></li>
+                        <li><a href="#servicios">Readaptación</a></li>
+                        <li><a href="#servicios">Entrenamiento funcional</a></li>
+                        <li><a href="#servicios">Pilates</a></li>
+                        <li><a href="#servicios">Recovery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h5>Contacto</h5>
+                    <ul>
+                        <li>📞 +54 261 4231234</li>
+                        <li>✉️ info@kinesicosport.com</li>
+                        <li>📍 Luján de Cuyo, Mendoza</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Kinesicosport. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
